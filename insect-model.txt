@@ -1,0 +1,4 @@
+Edgar Remy, Arthropod Detector, YOLO11n ArthroNat+flatbug, AGPL-3.0
+https://huggingface.co/edgaremy/arthropod-detector/tree/8b8dfa2b5904395566232c2308b928f113ee8645
+Original weights unchanged. Input grid, attention dimensions and detection anchors resized to 384x384 for Rook Macro Stack.
+ONNX Runtime Android 1.23.2, Microsoft, MIT https://github.com/microsoft/onnxruntime

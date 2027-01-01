@@ -1,0 +1,70 @@
+.. image:: samples/cover.png
+   :alt: ROOK MacroStack for Android
+   :width: 100%
+
+ROOK MacroStack
+===============
+
+**Macro photography for Android · Version 1.7 · By Dinesh**
+
+A bee's eye and the hairs behind it can sit in different planes of focus.
+ROOK MacroStack takes a sequence of photos at different focus distances
+and combines sharp regions into one image. Keep the original frames in a
+ZIP and try another blend later without disturbing the subject.
+
+**Android 10 or newer · ARM64** | `Privacy policy <https://dineshcreativelabs-hub.github.io/ROOK-MacroStack/>`_
+
+From viewfinder to finished image
+---------------------------------
+
+* **Find focus.** Inspect fine detail with the floating magnifier, eye sharpness meter and focus coverage map. Use insect tracking to help follow a moving subject.
+* **Control the light.** Adjust exposure compensation, ISO, shutter speed, white balance, Kelvin and tint. Torch brightness depends on camera support.
+* **Capture depth.** Mark the nearest and farthest details you want sharp. Adjust the frame count or use adaptive stepping.
+* **Choose a blend.** Try Depth Map for a still subject, Pyramid for fine textures or Motion when the subject shifts between frames.
+* **Refine the result.** Open a stack in the gallery, zoom in, reblend the ZIP or restore detail from a source frame. Share the finished image.
+
+Inside the app
+--------------
+
+These promotional screens show the app interface. The banner and macro
+subjects in Controls and Retouch use generated illustrations. They do
+not demonstrate camera output.
+
+.. list-table::
+   :widths: 33 33 33
+
+   * - .. image:: samples/01-Focus.png
+          :alt: Focus stacking overview
+     - .. image:: samples/02-Controls.png
+          :alt: Camera controls with an illustrative subject
+     - .. image:: samples/03-Color.png
+          :alt: White balance and color controls
+   * - .. image:: samples/04-Stack.png
+          :alt: Stack processing
+     - .. image:: samples/05-Reblend.png
+          :alt: Reblending a saved stack
+     - .. image:: samples/06-Retouch.png
+          :alt: Retouching with an illustrative subject
+
+Try your first stack
+--------------------
+
+Start with a stationary flower in soft light. Support the phone, focus on
+the closest petal and mark Start. Focus on the farthest petal you want
+sharp and mark End. Try 12 frames with Precise capture and Depth Map.
+If a band between petals stays soft, increase the frame count and repeat.
+For a resting bee, try a shorter burst with Fast capture and Motion blending.
+
+Licenses and credits
+--------------------
+
+This public showcase contains promotional images, license information
+and the privacy policy. The Android source is maintained separately.
+
+* **Android app** — `GNU GPL v3 <LICENSE>`_, based on `MacroStack <https://github.com/macrostackapp/macrostack>`_ at revision 188b8b7. Original authors retain their rights.
+* **Dinesh's original contributions** — also available under the `MIT license <LICENSE-MIT>`_. This additional grant excludes upstream code, models and third-party material.
+* **Insect detection** — Edgar Remy's `Arthropod Detector <https://huggingface.co/edgaremy/arthropod-detector/tree/8b8dfa2b5904395566232c2308b928f113ee8645>`_ uses `AGPL v3 <https://www.gnu.org/licenses/agpl-3.0.html>`_. See the `model adaptation notes <insect-model.txt>`_.
+* **Inference runtime** — Microsoft `ONNX Runtime <https://github.com/microsoft/onnxruntime>`_, MIT.
+
+The software licenses above describe the app and its components. They do
+not grant rights to the ROOK branding or promotional images.
