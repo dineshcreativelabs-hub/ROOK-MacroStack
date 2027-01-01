@@ -5,7 +5,7 @@
 ROOK MacroStack
 ===============
 
-**Macro photography for Android · Version 1.8 · By Dinesh**
+**Macro photography for Android · Version 2.0 · By Dinesh**
 
 A bee's eye and the hairs behind it can sit in different planes of focus.
 ROOK MacroStack takes a sequence of photos at different focus distances
@@ -14,12 +14,23 @@ ZIP and try another blend later without disturbing the subject.
 
 **Android 10 or newer · ARM64** | `Privacy policy <https://dineshcreativelabs-hub.github.io/ROOK-MacroStack/>`_
 
-What's new in 1.8
------------------
+Handheld mode in 2.0
+--------------------
 
-This maintenance release updates the Android build tools and their dependencies
-to address security advisories. Camera controls, stacking methods and saved
-ZIP workflows remain unchanged.
+Try a still flower in soft light. Handheld mode keeps the lens at your
+chosen focus distance while you move the phone through the subject's depth.
+
+1. Tap **Fast** or **Precise** and choose **Handheld**. Set the maximum
+   number of photos on the frame ruler. You can skip Start and End.
+2. Center the flower, focus on the nearest petal and tap the shutter once.
+   Move slowly closer, keeping the flower centered. ROOK takes a photo
+   when it detects new sharp detail.
+3. Watch the live inset fill in. **Coverage** estimates sharp detail in
+   the center of the preview. Check the edges in the finished photo.
+
+After at least three shots, the sweep can finish at 90% estimated coverage.
+It also stops at the shot limit or when no new detail appears. For a merged
+photo and the original ZIP, enable on-device stacking before capture.
 
 From viewfinder to finished image
 ---------------------------------
