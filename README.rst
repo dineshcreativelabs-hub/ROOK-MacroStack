@@ -5,7 +5,7 @@
 ROOK MacroStack
 ===============
 
-**Macro photography for Android · Version 1.7 · By Dinesh**
+**Macro photography for Android · Version 1.8 · By Dinesh**
 
 A bee's eye and the hairs behind it can sit in different planes of focus.
 ROOK MacroStack takes a sequence of photos at different focus distances
@@ -13,6 +13,13 @@ and combines sharp regions into one image. Keep the original frames in a
 ZIP and try another blend later without disturbing the subject.
 
 **Android 10 or newer · ARM64** | `Privacy policy <https://dineshcreativelabs-hub.github.io/ROOK-MacroStack/>`_
+
+What's new in 1.8
+-----------------
+
+This maintenance release updates the Android build tools and their dependencies
+to address security advisories. Camera controls, stacking methods and saved
+ZIP workflows remain unchanged.
 
 From viewfinder to finished image
 ---------------------------------
