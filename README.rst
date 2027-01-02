@@ -5,7 +5,7 @@
 ROOK MacroStack
 ===============
 
-**Macro photography for Android · Version 2.0 · By Dinesh**
+**Macro photography for Android · Version 2.1 · By Dinesh**
 
 A bee's eye and the hairs behind it can sit in different planes of focus.
 ROOK MacroStack takes a sequence of photos at different focus distances
@@ -14,7 +14,14 @@ ZIP and try another blend later without disturbing the subject.
 
 **Android 10 or newer · ARM64** | `Privacy policy <https://dineshcreativelabs-hub.github.io/ROOK-MacroStack/>`_
 
-Handheld mode in 2.0
+New in 2.1
+----------
+
+Select Ultra in Stack studio for still subjects. It turns on Strong focus peaking and uses depth boundaries to guide blending. Try Motion when your subject moves.
+
+Fast mode checks saved files and retries missing focus positions. If capture stays incomplete, check the frame count and try Precise. The camera bar adds timer and grid shortcuts. Virtual ND simulates darkening after capture and cannot restore clipped highlights. Long Exposure averages multiple frames with fixed focus. Try Insect Jewel or reblend a ZIP with different color settings.
+
+Handheld mode
 --------------------
 
 Try a still flower in soft light. Handheld mode keeps the lens at your
