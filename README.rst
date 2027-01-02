@@ -5,7 +5,7 @@
 ROOK MacroStack
 ===============
 
-**Macro photography for Android · Version 2.1 · By Dinesh**
+**Macro photography for Android · Version 2.2 · By Dinesh**
 
 A bee's eye and the hairs behind it can sit in different planes of focus.
 ROOK MacroStack takes a sequence of photos at different focus distances
@@ -14,8 +14,19 @@ ZIP and try another blend later without disturbing the subject.
 
 **Android 10 or newer · ARM64** | `Privacy policy <https://dineshcreativelabs-hub.github.io/ROOK-MacroStack/>`_
 
-New in 2.1
+New in 2.2
 ----------
+
+Open **Settings → Macro Lab** and choose one of eight subject presets. For a still flower, use Precise mode and set the focus range from the front petal to the back.
+
+* **Plan the stack.** Inspect edges at 20×. The depth heatmap shows relative focus during a scan. The adaptive focus rail concentrates shots around detail. Focus Gap Rescue can add up to six positions when the scene stays still.
+* **Blend the frames.** Ultra Detail Pro sharpens selected detail. Reflection control softens glare and center-depth isolation keeps the background softer. Dual-exposure HDR needs manual exposure support. Experimental 1.5× super resolution needs small frame offsets and enough memory.
+* **Check the result.** Review the estimated stack quality score. For supported stacks, the repair brush can suggest a sharp original. To estimate a size in millimeters, mark a known length in the same plane as the subject.
+
+Handheld and Long Exposure bypass Macro Lab capture settings. Real-camera performance varies by lens and subject.
+
+Capture tips
+------------
 
 Select Ultra in Stack studio for still subjects. It turns on Strong focus peaking and uses depth boundaries to guide blending. Try Motion when your subject moves.
 
